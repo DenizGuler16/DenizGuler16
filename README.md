@@ -22,14 +22,14 @@ I'm a third-year engineering student in Istanbul, Türkiye, interested in the in
 
 | Project | What I worked on |
 | --- | --- |
-| Smart RFID Security System | Team prototype integrating RFID authentication, keypad PIN verification, LCD feedback, a servo lock and lockout logic. |
-| Smart Irrigation with Fuzzy Logic | Academic fuzzy inference system developed in MATLAB to model irrigation control. |
-| Adjustable Laptop Stand | Parametric SolidWorks model, mechanical assembly and technical drawings with adjustable motion. |
-| Quarter-Car Suspension Simulation | Dynamic model of a vehicle suspension under different road input profiles. |
-| GFRP Composite Manufacturing | Team fabrication and characterization of a glass-fiber-reinforced composite plate. |
-| Echo Heist | Unity 2D game project developed during my internship in 2026. |
+| [Smart RFID Security System](https://github.com/DenizGuler16/rfid-security-system) | Team prototype integrating RFID authentication, keypad PIN verification, LCD feedback, a servo lock and lockout logic. |
+| [Smart Irrigation with Fuzzy Logic](https://github.com/DenizGuler16/fuzzy-logic-smart-irrigation) | Academic fuzzy inference system developed in MATLAB to model irrigation control. |
+| [Adjustable Laptop Stand](https://github.com/DenizGuler16/adjustable-laptop-stand) | Parametric SolidWorks model, mechanical assembly and technical drawings with adjustable motion. |
+| [Quarter-Car Suspension Simulation](https://github.com/DenizGuler16/quarter-car-suspension) | Dynamic model of a vehicle suspension under different road input profiles. |
+| [GFRP Composite Manufacturing](https://github.com/DenizGuler16/gfrp-composite-manufacturing) | Team fabrication and characterization of a glass-fiber-reinforced composite plate. |
+| [Echo Heist](https://github.com/DenizGuler16/echo-heist) | Unity 2D game project developed during my internship in 2026. |
 
-I am organizing project documentation and shareable source files for this profile. Academic and team projects will be documented with appropriate attribution.
+Each linked repository contains verified project documentation, including the technical approach, my contribution, results and limitations. Academic team projects are attributed to the team, and source files are shared only when publication is permitted.
 
 ## Connect
 
